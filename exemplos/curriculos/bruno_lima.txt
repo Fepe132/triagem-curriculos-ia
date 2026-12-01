@@ -1,0 +1,22 @@
+Bruno Henrique Lima
+bruno.lima@email.com - (81) 98877-6655
+Recife, PE - 21 anos - solteiro
+
+OBJETIVO
+Estágio na área de desenvolvimento web.
+
+FORMAÇÃO
+Sistemas de Informação - Faculdade Exemplo do Recife - 4º período
+
+CONHECIMENTOS
+HTML, CSS, JavaScript, React, Node.js
+Git
+Banco de dados MySQL
+Inglês básico
+
+EXPERIÊNCIA
+Freelancer (2025 - atual): criação de sites institucionais para pequenos comércios usando React e Node.js.
+
+CURSOS
+Curso online de JavaScript moderno (40h)
+Introdução à Inteligência Artificial - curso livre de 8 horas
